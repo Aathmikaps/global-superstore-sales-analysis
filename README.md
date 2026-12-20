@@ -1,6 +1,6 @@
 # Data Science Internship Portfolio — Skill Nexis
 
-This repository documents my work and practical assignments completed during my **4-week Data Science with Python Internship at Skill Nexis**. It currently includes projects and exercises from Weeks 1 and 2.
+This repository documents my work and practical assignments completed during my **4-week Data Science with Python Internship at Skill Nexis**. It includes projects and exercises from Weeks 1, 2, and 3.
 
 ## Week 1 — Global Superstore Sales Analysis (Excel)
 
@@ -75,6 +75,38 @@ Practiced SQL querying and Python data analysis using a separate **200-row sales
 
 ---
 
+## Week 3 — Python and Data Wrangling
+
+### Overview
+Practiced Python fundamentals and used Pandas to clean and manipulate the supplied exercise dataset. Explored basic data visualization with Matplotlib and Seaborn.
+
+### Topics practiced
+- Python data structures: lists, tuples, dictionaries, and sets
+- Defining and calling Python functions
+- Writing a reusable data-cleaning function
+- Loading and inspecting CSV data with Pandas
+- Identifying and removing duplicate records
+- Converting date values and handling invalid or missing dates
+- Handling missing calorie values using the column median
+- Filtering rows based on a condition
+- Creating a derived `Calories_per_Minute` column
+- Merging DataFrames
+- Creating scatter plots, histograms, and box plots with Matplotlib and Seaborn
+
+### Data-cleaning summary
+- Started with 32 records and 5 columns.
+- Removed 1 duplicate record, leaving 31 records.
+- Filled 2 missing values in `Calories` using the median.
+- Converted the `Date` column to datetime; 2 unresolved date values remain missing because valid dates were not available.
+- Created the derived `Calories_per_Minute` column.
+- Retained the unusual 450-minute duration record rather than removing it without evidence that it was invalid.
+
+### Week 3 files
+- `Week_3/Week_3_Python_Data_Wrangling.ipynb` — notebook containing the Python, Pandas, and visualization exercises.
+- `Week_3/Week_3_Cleaned_Dataset.csv` — cleaned dataset exported from the notebook.
+
+---
+
 ## Repository structure
 
 ```text
@@ -84,13 +116,18 @@ global-superstore-sales-analysis/
 ├── dashboard-preview.png
 ├── Week_2_SQL_Analysis.sql
 ├── Week_2_Pandas_Analysis.ipynb
+├── Week_3/
+│   ├── Week_3_Python_Data_Wrangling.ipynb
+│   └── Week_3_Cleaned_Dataset.csv
 └── README.md
 ```
 
 ## Learning outcomes so far
 - Practiced data preparation, summarization, and dashboard creation in Excel.
 - Applied SQL filtering, aggregation, grouping, joins, subqueries, and conditional expressions.
-- Used Pandas to inspect, clean-check, group, sort, and explore numerical relationships in a dataset.
+- Used Pandas to inspect, clean-check, group, sort, and explore numerical relationships in a sales dataset.
+- Applied Python data structures, functions, and reusable scripting to a dataset.
+- Cleaned and transformed data, handled missing and duplicate values, merged DataFrames, and created visualizations.
 - Organized practical work and documentation in a GitHub repository.
 
 ---
