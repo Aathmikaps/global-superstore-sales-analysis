@@ -1,6 +1,6 @@
 # Data Science Internship Portfolio — Skill Nexis
 
-This repository documents my work and practical assignments completed during my **4-week Data Science with Python Internship at Skill Nexis**. It includes projects and exercises from Weeks 1, 2, and 3.
+This repository documents my work and practical assignments completed during my **4-week Data Science with Python Internship at Skill Nexis**. It includes projects and exercises from Weeks 1, 2, 3, and 4.
 
 ## Week 1 — Global Superstore Sales Analysis (Excel)
 
@@ -107,6 +107,59 @@ Practiced Python fundamentals and used Pandas to clean and manipulate the suppli
 
 ---
 
+## Week 4 — Sales Analysis, Regression & Power BI Dashboard
+
+### Overview
+Completed an end-to-end sales analysis capstone using a 700-row sales dataset. Cleaned and explored the data with Python, built a Linear Regression model to estimate sales, and created an interactive Power BI dashboard.
+
+### Data preparation and exploratory data analysis
+- Inspected the dataset structure, missing values, and duplicate records.
+- Standardized column names and converted date values to datetime.
+- Handled missing discount-band values by assigning the `No Discount` category to records with no discount.
+- Exported the cleaned dataset for further analysis.
+- Analyzed sales, profit, discounts, products, countries, customer segments, and monthly trends.
+
+### Regression model
+- Built a Linear Regression model using a preprocessing pipeline.
+- Applied scaling to numerical features and one-hot encoding to categorical features.
+- Used an 80/20 train-test split.
+- Evaluated the model using MAE, MSE, RMSE, and R².
+
+**Test-set results:**
+- MAE: 78,386.63
+- RMSE: 109,673.34
+- R²: 0.7828
+
+The model estimates sales for individual records based on the selected input features. It is not a time-series forecasting model.
+
+### Power BI dashboard
+Created a two-page interactive dashboard:
+- **Sales Overview:** revenue, profit, units sold, discounts, and sales comparisons by product, country, and customer segment.
+- **Detailed Analysis:** monthly sales trend, profit by product, and sales by discount band.
+- Added Year, Country, and Segment slicers for interactive filtering.
+
+### Key findings
+- Total sales: 118,726,350.26
+- Total profit: 16,893,702.26
+- Total discounts: 9,205,248.24
+- Paseo recorded the highest sales and profit among products.
+- The Government segment recorded the highest sales and profit.
+- The Enterprise segment showed a negative profit, indicating an area for further investigation.
+
+### Week 4 files
+- `Week 4.zip` — ZIP archive containing the project dataset, Jupyter Notebook, final report (PDF and DOCX), and Power BI dashboard (`.pbix`).
+
+### Tools and techniques
+- Python 3
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- Microsoft Power BI
+- Git and GitHub
+
+---
+
 ## Repository structure
 
 ```text
@@ -119,19 +172,23 @@ global-superstore-sales-analysis/
 ├── Week_3/
 │   ├── Week_3_Python_Data_Wrangling.ipynb
 │   └── Week_3_Cleaned_Dataset.csv
+├── Week 4.zip
 └── README.md
 ```
 
-## Learning outcomes so far
+## Learning outcomes
+
 - Practiced data preparation, summarization, and dashboard creation in Excel.
 - Applied SQL filtering, aggregation, grouping, joins, subqueries, and conditional expressions.
 - Used Pandas to inspect, clean-check, group, sort, and explore numerical relationships in a sales dataset.
 - Applied Python data structures, functions, and reusable scripting to a dataset.
 - Cleaned and transformed data, handled missing and duplicate values, merged DataFrames, and created visualizations.
+- Built a regression workflow using scikit-learn and interpreted model evaluation metrics.
+- Created an interactive Power BI dashboard to communicate business insights.
 - Organized practical work and documentation in a GitHub repository.
 
 ---
 
 **Internship:** Skill Nexis — Data Science with Python  
 **Duration:** 4 weeks  
-**Status:** Ongoing
+**Status:** Completed
